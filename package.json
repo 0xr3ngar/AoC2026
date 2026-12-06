@@ -1,0 +1,16 @@
+{
+    "devDependencies": {
+        "@types/node": "^26.6.11",
+        "@types/bun": "latest"
+    },
+    "name": "proj",
+    "type": "module",
+    "private": true,
+    "scripts": {
+        "typecheck": "bun check",
+        "day": "bun run runner.ts"
+    },
+    "peerDependencies": {
+        "typescript": "^7"
+    }
+}
