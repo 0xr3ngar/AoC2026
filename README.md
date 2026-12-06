@@ -1,23 +1,29 @@
-# proj
+# Advent of Code 2026 🎄
 
-To install dependencies:
+Solutions for [Advent of Code 2026](https://adventofcode.com) written in TypeScript. Not really optimal perf, trying to remember how to code because the AI mind virus got to me and I cant code manually for shit...
 
-```bash
-bun install
-```
+## Running Solutions
 
-To run:
+Run a specific day's puzzle:
 
 ```bash
-bun run index.ts
+bun run day <number> [--part <1|2>]
 ```
 
-To type check:
+Examples:
 
 ```bash
-bun check
+bun run day 1 --part 1   # Runs solves/day1/index.ts for Part 1
+bun run day 1 --part 2   # Runs solves/day1/index.ts for Part 2
+bun run day 1            # Defaults to Part 1
 ```
 
-Run `bun fmt` to format the code.
+## Project Structure
 
-This project was created using `bun init` in bun v1.4.5. [Bun](https://bun.com) is a fast all-in-one JavaScript runtime.
+```text
+├── runner.ts        # CLI runner that resolves the day folder and part flag
+└── solves/
+    └── day1/
+        ├── index.ts # Solution code
+        └── input    # Puzzle input
+```
